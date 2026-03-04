@@ -1,0 +1,211 @@
+/* Google Professional Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+/* LEFT SIDE PANEL */
+.signup-left {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  text-align: center;
+  color: white;
+
+  /* Remove any old background */
+  background-color: transparent;
+
+  /* Multi-layer gradient */
+  background:
+    radial-gradient(circle at 20% 30%, #9b2dac 0%, transparent 60%),
+    radial-gradient(circle at 80% 25%, #953fe6 0%, transparent 60%),
+    radial-gradient(circle at 50% 80%, #744bd3 0%, transparent 60%),
+    radial-gradient(circle at 70% 70%, #5355d4 0%, transparent 60%),
+    linear-gradient(135deg, #6a359e, #7c3aed);
+
+  background-blend-mode: screen;
+}
+/* Welcome Text Animation */
+/* Container for both texts */
+/* Typing text */
+.typing-text {
+  margin-top: 20px;
+  font-size: 25px;
+  font-weight: 500;
+
+  white-space: nowrap;
+  overflow: hidden;
+
+  border-right: 2px solid white;
+  width: 0;
+
+  animation: typing 3s steps(55, end) 1.2s forwards,
+             blink 0.7s step-end 1.2s 6,
+             removeCursor 0.1s linear 4.2s forwards;
+}
+
+/* Typing effect */
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+/* Cursor blink */
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}
+
+/* Remove cursor completely */
+@keyframes removeCursor {
+  to {
+    border-right: none;
+  }
+}
+
+/* MAIN WRAPPER */
+.signup-wrapper {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+/* LEFT SIDE PANEL */
+.signup-left {
+  flex: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  padding: 40px;
+}
+
+/* Welcome Text Animation */
+.signup-left h1 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 1px;
+
+  opacity: 0;
+  transform: scale(0.8);
+  animation: zoomFade 1s ease-out forwards;
+}
+
+@keyframes zoomFade {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* RIGHT SIDE PANEL */
+.signup-right {
+  flex: 1;
+  background: #f8f9fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* FORM */
+.signup-right form {
+  width: 70%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADING */
+.signup-right h2 {
+  font-size: 30px;
+  font-weight: 600;
+  color: #2d2d2d;
+  margin-bottom: 6px;
+  letter-spacing: 0.5px;
+}
+
+/* SUBTEXT */
+.signup-right p {
+  font-size: 14px;
+  font-weight: 400;
+  color: #6c757d;
+  margin-bottom: 30px;
+}
+
+/* INPUT FIELDS */
+.signup-right input {
+  background: #f1f3f5;
+  border: 1px solid #e0e0e0;
+  padding: 14px 15px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 400;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.signup-right input:focus {
+  border-color: #7b2cbf;
+  background: #ffffff;
+  box-shadow: 0 0 0 2px rgba(123, 44, 191, 0.1);
+}
+
+/* BUTTON */
+.signup-right button {
+  background: linear-gradient(90deg, #7b2cbf, #9d4edd);
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.signup-right button:hover {
+  opacity: 0.95;
+  transform: translateY(-2px);
+}
+
+/* LOGIN LINK */
+.login-link {
+  margin-top: 20px;
+  font-size: 14px;
+  text-align: center;
+  color: #555;
+}
+
+.login-link span {
+  color: #7b2cbf;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 5px;
+  transition: 0.2s;
+}
+
+.login-link span:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+  .signup-wrapper {
+    flex-direction: column;
+  }
+
+  .signup-left {
+    height: 35%;
+  }
+
+  .signup-right {
+    height: 65%;
+  }
+}

@@ -1,0 +1,69 @@
+.admin-container {
+  padding: 35px;
+  color: black;
+}
+
+.admin-container h2 {
+  text-align: center;
+  margin-bottom: 35px;
+  font-size: 34px;
+  font-weight: 800;
+  color: #1f2937;
+}
+
+.admin-card {
+  display: flex;
+  justify-content: space-between;
+  background: #ffffffdd;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  border-left: 6px solid transparent;
+}
+
+.admin-card.risk {
+  border-left: 6px solid crimson;
+}
+
+.status {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.status.submitted {
+  background: orange;
+  color: white;
+}
+
+.status.approved {
+  background: green;
+  color: white;
+}
+
+.status.rejected {
+  background: crimson;
+  color: white;
+}
+
+.fraud-box {
+  margin-top: 10px;
+  background: #ffe4e6;
+  padding: 10px;
+  border-radius: 8px;
+  color: #991b1b;
+  font-size: 14px;
+}
+
+.actions button {
+  padding: 8px 14px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.actions .reject {
+  background: crimson;
+  color: white;
+}

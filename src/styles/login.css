@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.login-wrapper {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+/* LEFT SIDE */
+.login-left {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  padding: 40px;
+background-color: transparent;
+ background:
+    radial-gradient(circle at 20% 30%, #9b2dac 0%, transparent 60%),
+    radial-gradient(circle at 80% 25%, #953fe6 0%, transparent 60%),
+    radial-gradient(circle at 50% 80%, #744bd3 0%, transparent 60%),
+    radial-gradient(circle at 70% 70%, #5355d4 0%, transparent 60%),
+    linear-gradient(135deg, #6a359e, #7c3aed);
+     background-blend-mode: screen;
+}
+
+.login-left h1 {
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+  opacity: 0;
+  transform: translateX(-80px);
+  animation: slideFromLeft 1.2s ease-out forwards;
+}
+
+@keyframes slideFromLeft {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* RIGHT SIDE */
+.login-right {
+  flex: 1;
+  background: #f8f9fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  width: 70%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-card h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #2d2d2d;
+}
+
+.login-card p {
+  font-size: 14px;
+  color: #6c757d;
+  margin-bottom: 25px;
+}
+
+.login-card input {
+  background: #f1f3f5;
+  border: 1px solid #e0e0e0;
+  padding: 14px 15px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.login-card input:focus {
+  border-color: #7b2cbf;
+  background: #ffffff;
+  box-shadow: 0 0 0 2px rgba(123, 44, 191, 0.1);
+}
+
+.login-card button {
+  background: linear-gradient(90deg, #7b2cbf, #9d4edd);
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.login-card button:hover {
+  opacity: 0.95;
+  transform: translateY(-2px);
+}
+
+.signup-link {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+}
+
+.signup-link span {
+  color: #7b2cbf;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.signup-link span:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .login-wrapper {
+    flex-direction: column;
+  }
+
+  .login-left {
+    height: 35%;
+  }
+
+  .login-right {
+    height: 65%;
+  }
+}
